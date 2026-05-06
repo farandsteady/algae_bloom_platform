@@ -1,0 +1,12 @@
+{
+  "mapImage": "/images/maps/menindee_map.png",
+  "updateTime": "2025-04-18 10:30",
+  "riskAreas": [
+    { "name": "Lake Menindee 北部浅水区", "level": "高风险", "x": 42, "y": 28, "reason": "NDCI 与叶绿素 a 指标同步升高" },
+    { "name": "Pamamaroo 东岸混合区", "level": "高风险", "x": 20, "y": 70, "reason": "岸边混合像元附近存在连续疑似水华" },
+    { "name": "Cawndilla 南部回水湾", "level": "高风险", "x": 60, "y": 30, "reason": "未来 14 天风险评分保持高位" },
+    { "name": "Tandure 中部水域", "level": "中风险", "x": 66, "y": 30, "reason": "藻蓝蛋白浓度处于上升通道" },
+    { "name": "Menindee 入湖口", "level": "中风险", "x": 35, "y": 50, "reason": "浊度扰动增强，需持续复核" },
+    { "name": "下游连通水道", "level": "低风险", "x": 70, "y": 20, "reason": "水质指标稳定，未形成连续异常" }
+  ]
+}

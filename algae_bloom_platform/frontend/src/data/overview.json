@@ -1,0 +1,30 @@
+{
+  "systemName": "浑湖智瞰",
+  "subtitle": "基于空间监测与时间预警双线协同的水藻水华智能分析系统",
+  "studyArea": "澳大利亚 Menindee 湖群",
+  "dataSource": "Sentinel-2 L2A 遥感影像、站点实测水质数据、人工黄金标准测试集",
+  "analysisDate": "2025-04-18",
+  "overviewCards": [
+    { "label": "遥感影像日期", "value": "2025-04-18", "description": "最近一期有效观测" },
+    { "label": "疑似水华面积", "value": "18.7 km²", "description": "空间识别结果统计" },
+    { "label": "高风险站点数量", "value": "3 个", "description": "未来 14 天重点关注" },
+    { "label": "黄金标准测试集数量", "value": "3000 个 Patch", "description": "人工精修验证样本" }
+  ],
+  "systemFlow": [
+    "Sentinel-2 遥感影像获取",
+    "去云与有效像元筛选",
+    "多波段与水华指数特征构建",
+    "忽略带伪标签生成",
+    "Attention U-Net 水华空间分割",
+    "人工黄金标准测试集可信评测",
+    "站点实测数据与遥感特征匹配",
+    "未来 7 天与 14 天风险预测",
+    "预警处置建议输出"
+  ],
+  "outputs": [
+    { "name": "水华空间分布图", "value": "识别疑似水华范围、边界和重点巡查区域" },
+    { "name": "模型可信评测结果", "value": "基于人工黄金标准测试集计算 Precision、Recall、F1、IoU" },
+    { "name": "站点风险趋势", "value": "输出当前风险、未来 7 天风险和未来 14 天风险" },
+    { "name": "处置建议清单", "value": "结合风险等级、主要原因和业务响应策略生成建议措施" }
+  ]
+}

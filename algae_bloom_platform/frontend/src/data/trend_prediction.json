@@ -1,0 +1,66 @@
+{
+  "modelGroup": "RF / XGBoost / LightGBM 集成评估",
+  "target": "当前状态、未来 7 天风险、未来 14 天风险",
+  "stations": [
+    {
+      "stationId": "MND-01",
+      "stationName": "Lake Menindee 北部站",
+      "currentRisk": "高风险",
+      "risk7d": "高风险",
+      "risk14d": "高风险",
+      "trend": "持续高位",
+      "chlA": 46.2,
+      "phycocyanin": 31.5,
+      "mainReason": "叶绿素 a 与藻蓝蛋白浓度保持高位，近邻遥感像元疑似水华占比升高。",
+      "series": [
+        { "date": "04-01", "score": 72 },
+        { "date": "04-04", "score": 76 },
+        { "date": "04-07", "score": 79 },
+        { "date": "04-10", "score": 83 },
+        { "date": "04-13", "score": 86 },
+        { "date": "04-16", "score": 88 },
+        { "date": "04-18", "score": 90 }
+      ]
+    },
+    {
+      "stationId": "MND-02",
+      "stationName": "Pamamaroo 东岸站",
+      "currentRisk": "中风险",
+      "risk7d": "高风险",
+      "risk14d": "高风险",
+      "trend": "快速升高",
+      "chlA": 38.7,
+      "phycocyanin": 27.9,
+      "mainReason": "岸边混合区 NDCI 增强，站点滚动均值呈升高趋势。",
+      "series": [
+        { "date": "04-01", "score": 55 },
+        { "date": "04-04", "score": 59 },
+        { "date": "04-07", "score": 64 },
+        { "date": "04-10", "score": 68 },
+        { "date": "04-13", "score": 75 },
+        { "date": "04-16", "score": 82 },
+        { "date": "04-18", "score": 85 }
+      ]
+    },
+    {
+      "stationId": "MND-03",
+      "stationName": "Cawndilla 南部站",
+      "currentRisk": "中风险",
+      "risk7d": "中风险",
+      "risk14d": "高风险",
+      "trend": "缓慢升高",
+      "chlA": 32.4,
+      "phycocyanin": 23.6,
+      "mainReason": "未来 14 天预测窗口内水温与叶绿素 a 组合特征持续增强。",
+      "series": [
+        { "date": "04-01", "score": 48 },
+        { "date": "04-04", "score": 52 },
+        { "date": "04-07", "score": 57 },
+        { "date": "04-10", "score": 61 },
+        { "date": "04-13", "score": 65 },
+        { "date": "04-16", "score": 69 },
+        { "date": "04-18", "score": 73 }
+      ]
+    }
+  ]
+}

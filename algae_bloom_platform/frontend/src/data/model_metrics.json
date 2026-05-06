@@ -1,0 +1,30 @@
+{
+  "modelName": "Attention U-Net",
+  "testSet": "人工黄金标准测试集",
+  "testPatchCount": 3000,
+  "testDateCount": 30,
+  "mainMetrics": [
+    { "name": "Precision", "value": 0.887 },
+    { "name": "Recall", "value": 0.861 },
+    { "name": "F1", "value": 0.874 },
+    { "name": "IoU", "value": 0.776 }
+  ],
+  "comparison": [
+    { "strategy": "单阈值标签", "precision": 0.792, "recall": 0.818, "f1": 0.805, "iou": 0.673 },
+    { "strategy": "三类忽略带标签", "precision": 0.887, "recall": 0.861, "f1": 0.874, "iou": 0.776 }
+  ],
+  "ablation": [
+    { "feature": "仅多光谱波段", "f1": 0.821, "iou": 0.696 },
+    { "feature": "多光谱 + 藻华指数", "f1": 0.852, "iou": 0.742 },
+    { "feature": "多光谱 + 指数 + 水体掩膜", "f1": 0.874, "iou": 0.776 }
+  ],
+  "evaluationImages": [
+    { "title": "真彩色影像", "url": "/images/evaluation/eval_rgb_01.png" },
+    { "title": "人工黄金标准标签", "url": "/images/evaluation/eval_gold_01.png" },
+    { "title": "模型预测结果", "url": "/images/evaluation/eval_pred_01.png" }
+  ],
+  "notes": [
+    "人工黄金标准测试集不参与模型训练，主要用于独立可信评测。",
+    "忽略区不参与主要指标统计，用于处理边界模糊、泥沙混叠和岸边混合像元。"
+  ]
+}

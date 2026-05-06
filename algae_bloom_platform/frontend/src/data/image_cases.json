@@ -1,0 +1,38 @@
+{
+  "processSteps": [
+    "目标湖区 ROI 筛选",
+    "Sentinel-2 L2A 影像接入",
+    "云层与无效像元剔除",
+    "多波段反射率标准化",
+    "NDCI、FAI、CI、FLH 等指数计算",
+    "waterMask、coreWaterMask、validMask 构建",
+    "Patch 样本切片与元数据记录",
+    "正样本、负样本、忽略区三类标签生成"
+  ],
+  "labelRules": [
+    { "label": "正样本", "color": "红色", "description": "高置信度疑似水华像元，用于模型学习水华光谱与空间形态。" },
+    { "label": "负样本", "color": "灰色", "description": "明确非水华水体或背景区域，用于约束误检。" },
+    { "label": "忽略区", "color": "黑色", "description": "阈值附近、岸边混合或难以稳定判读的像元，不参与主要损失和指标统计。" }
+  ],
+  "featureGroups": [
+    { "name": "可见光与红边波段", "items": ["B2", "B3", "B4", "B5", "B6", "B7"] },
+    { "name": "近红外与短波红外波段", "items": ["B8", "B8A", "B11", "B12"] },
+    { "name": "藻华相关指数", "items": ["NDCI", "FAI", "CI", "FLH", "SABI"] },
+    { "name": "水体与质量掩膜", "items": ["waterMask", "coreWaterMask", "validMask", "NDWI", "MNDWI", "NDTI"] }
+  ],
+  "cases": [
+    {
+      "date": "2025-04-18",
+      "area": "Menindee 湖群北部与东岸混合区",
+      "cloudCover": "4.8%",
+      "imageQuality": "有效像元比例 91.6%",
+      "remoteImage": "/images/remote/remote_case_01.png",
+      "ndciImage": "/images/masks/ndci_case_01.png",
+      "pseudoLabel": "/images/masks/pseudo_label_case_01.png",
+      "predictionImage": "/images/predictions/prediction_case_01.png",
+      "bloomArea": "18.7 km²",
+      "riskLevel": "高风险",
+      "description": "该期影像显示北部浅水区与东岸混合区存在连续疑似水华分布，边界附近设置忽略区以降低标签噪声影响。"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slices": [
+    {
+      "name": "patch_001",
+      "displayName": "Menindee_2024_04_02_x2496_y64",
+      "date": "2024-04-02",
+      "area": "湖群中部地区",
+      "resultImage": "/images/slices/result/patch_001_result.png",
+      "bloomRatio": 23.6,
+      "ignoreRatio": 43.2,
+      "riskLevel": "高风险",
+      "description": "该切片位于湖群中部地区，模型识别出较连续的疑似水华区域，边界附近存在一定不确定区域。"
+    },
+    {
+      "name": "patch_002",
+      "displayName": "Pamamaroo_2024_04_02_x1856_y512",
+      "date": "2024-04-02",
+      "area": "Pamamaroo 东岸浅水区",
+      "resultImage": "/images/slices/result/patch_002_result.png",
+      "bloomRatio": 27.3,
+      "ignoreRatio": 9.4,
+      "riskLevel": "中风险",
+      "description": "该切片存在局部疑似水华聚集，水体边界附近设置忽略区域用于降低混合像元影响。"
+    },
+    {
+      "name": "patch_003",
+      "displayName": "Cawndilla_2024_04_02_x1152_y1024",
+      "date": "2024-04-02",
+      "area": "Cawndilla 南部回水湾",
+      "resultImage": "/images/slices/result/patch_003_result.png",
+      "bloomRatio": 13.7,
+      "ignoreRatio": 6.2,
+      "riskLevel": "低风险",
+      "description": "该切片疑似水华占比较低，主要异常集中在局部缓流区域。"
+    }
+  ]
+}
